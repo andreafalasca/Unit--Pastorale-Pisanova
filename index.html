@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Unità Pastorale Pisanova — Tre chiese, una sola comunità</title>
+<meta name="description" content="Unità Pastorale Pisanova, Pisa: San Michele degli Scalzi, Maccatella e Sacra Famiglia. Orari delle messe, avvisi, attività e contatti." />
+<!--
+  DEMO DI STRUTTURA — non è il sito pubblicato.
+  Orari e telefoni sono quelli già pubblici sul sito attuale
+  (unitapastoralepisanova.altervista.org, letto il 16/12/2026) e vanno
+  riconfermati con la parrocchia prima di qualsiasi pubblicazione.
+  Avvisi e appuntamenti qui sono segnaposto dichiarati: non inventare
+  contenuti reali. Vedi README.md per la decisione WordPress vs statico.
+-->
+<style>
+  :root {
+    --paper: #faf7f1;
+    --ink: #23201b;
+    --muted: #6b6459;
+    --line: #e3dccd;
+    --accent: #7a4a21;
+    --accent-soft: #f0e6d8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 1.0625rem/1.6 Georgia, "Times New Roman", serif;
+  }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+  header.site {
+    border-bottom: 1px solid var(--line);
+    padding: 1rem 0;
+  }
+  header.site .wrap {
+    display: flex; flex-wrap: wrap; gap: 0.75rem 2rem;
+    align-items: baseline; justify-content: space-between;
+  }
+  .brand { font-size: 1.125rem; font-weight: 700; letter-spacing: 0.01em; }
+  nav a {
+    color: var(--ink); text-decoration: none; margin-right: 1.25rem;
+    font-family: system-ui, sans-serif; font-size: 0.95rem;
+    padding: 0.5rem 0; display: inline-block;
+  }
+  nav a:last-child { margin-right: 0; }
+  nav a:hover, nav a:focus { color: var(--accent); text-decoration: underline; }
+  .hero { padding: 4rem 0 3rem; }
+  .hero p.kicker {
+    font-family: system-ui, sans-serif; font-size: 0.85rem;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent);
+    margin: 0 0 1rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.05;
+    font-weight: 600; margin: 0 0 1.25rem; max-width: 14ch;
+  }
+  .hero p.lede { font-size: 1.2rem; color: var(--muted); max-width: 38rem; margin: 0 0 2rem; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn {
+    font-family: system-ui, sans-serif; font-size: 1rem; font-weight: 600;
+    padding: 0.85rem 1.5rem; border-radius: 999px; text-decoration: none;
+    min-height: 48px; display: inline-flex; align-items: center;
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.ghost { border: 1px solid var(--ink); color: var(--ink); }
+  section { padding: 3rem 0; border-top: 1px solid var(--line); }
+  section h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); font-weight: 600; margin: 0 0 0.5rem; }
+  section p.intro { color: var(--muted); max-width: 40rem; margin: 0 0 2rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 1.05rem; }
+  th, td { text-align: left; padding: 0.8rem 0.75rem; border-bottom: 1px solid var(--line); }
+  th { font-family: system-ui, sans-serif; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  td.ora { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+  .note { font-size: 0.95rem; color: var(--muted); margin-top: 1rem; }
+  .cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+  .card {
+    border: 1px solid var(--line); border-radius: 1rem; padding: 1.5rem;
+    background: #fff;
+  }
+  .card h3 { margin: 0 0 0.5rem; font-size: 1.3rem; font-weight: 600; }
+  .card p { margin: 0.25rem 0; color: var(--muted); }
+  .card p strong { color: var(--ink); }
+  .placeholder {
+    border: 1px dashed var(--accent); background: var(--accent-soft);
+    border-radius: 1rem; padding: 1.5rem; color: var(--ink);
+  }
+  .placeholder p { margin: 0.25rem 0; }
+  footer.site { border-top: 1px solid var(--line); padding: 2.5rem 0 3rem; color: var(--muted); font-size: 0.95rem; }
+  footer.site .wrap { display: flex; flex-wrap: wrap; gap: 1rem 3rem; justify-content: space-between; }
+  @media (max-width: 40rem) {
+    .hero { padding: 2.5rem 0 2rem; }
+    th:nth-child(3), td:nth-child(3) { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand">Unità Pastorale Pisanova</div>
+    <nav aria-label="Navigazione principale">
+      <a href="#orari">Orari messe</a>
+      <a href="#avvisi">Avvisi</a>
+      <a href="#chiese">Le tre chiese</a>
+      <a href="#attivita">Attività</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <p class="kicker">Pisa · San Michele degli Scalzi · Maccatella · Sacra Famiglia</p>
+      <h1>Tre chiese, una sola comunità.</h1>
+      <p class="lede">Orari delle messe, avvisi della settimana e attività
+      dell'Unità Pastorale Pisanova, in un posto solo.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#orari">Orari delle messe</a>
+        <a class="btn ghost" href="#contatti">Contatti</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="orari">
+    <div class="wrap">
+      <h2>Orari delle messe</h2>
+      <p class="intro">Gli orari qui sotto sono quelli già pubblicati sul
+      sito attuale: vanno riconfermati con la parrocchia prima della
+      pubblicazione, anche per le variazioni nelle feste.</p>
+      <table>
+        <thead>
+          <tr><th scope="col">Giorno</th><th scope="col">Ora</th><th scope="col">Chiesa</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Domenica</td><td class="ora">08:00</td><td>Sacra Famiglia</td></tr>
+          <tr><td>Domenica</td><td class="ora">09:00</td><td>Maccatella</td></tr>
+          <tr><td>Domenica</td><td class="ora">10:00</td><td>San Michele degli Scalzi</td></tr>
+          <tr><td>Domenica</td><td class="ora">18:30</td><td>Sacra Famiglia</td></tr>
+          <tr><td>Lunedì – Venerdì</td><td class="ora">18:00</td><td>Sacra Famiglia</td></tr>
+          <tr><td>Sabato (prefestiva)</td><td class="ora">17:30</td><td>San Michele degli Scalzi</td></tr>
+          <tr><td>Sabato (prefestiva)</td><td class="ora">18:30</td><td>Sacra Famiglia</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Aggiornato il: <em>da inserire a ogni modifica</em>.
+      In WordPress questa tabella si genera da un unico elenco di orari,
+      riusato in home, qui e nel footer.</p>
+    </div>
+  </section>
+
+  <section id="avvisi">
+    <div class="wrap">
+      <h2>Avvisi</h2>
+      <p class="intro">Avvisi brevi e datati, separati dal foglio
+      settimanale "Comunità della settimana", che avrà il suo archivio.</p>
+      <div class="placeholder">
+        <p><strong>Segnaposto dichiarato.</strong> Qui vanno gli avvisi
+        reali della settimana, pubblicati da chi aggiorna il sito.
+        Nessun avviso è stato inventato per questa demo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="chiese">
+    <div class="wrap">
+      <h2>Le tre chiese</h2>
+      <p class="intro">Indirizzi e telefoni dal sito attuale, da
+      riconfermare. Per ciascuna chiesa: foto reale, mappa e una riga di
+      storia (i testi del sito attuale si riusano).</p>
+      <div class="cards">
+        <article class="card">
+          <h3>San Michele degli Scalzi</h3>
+          <p>Via San Michele degli Scalzi 167, Pisa</p>
+          <p>Tel. <strong>050 544767</strong></p>
+          <p>Chiesa ricordata dal 1025, con il campanile inclinato.</p>
+        </article>
+        <article class="card">
+          <h3>Maccatella</h3>
+          <p>Via Maccatella 18, Pisa</p>
+          <p>Oratorio Nostra Signora di Lourdes</p>
+          <p>Telefono: <em>da chiedere, sul sito attuale non c'è</em>.</p>
+        </article>
+        <article class="card">
+          <h3>Sacra Famiglia</h3>
+          <p>Via Enrico Pistolesi 2, 56124 Pisa</p>
+          <p>Tel. <strong>050 598223</strong></p>
+          <p>Parrocchia dal 1983, chiesa consacrata il 3 luglio 1988.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="attivita">
+    <div class="wrap">
+      <h2>Attività</h2>
+      <p class="intro">Sul sito attuale questa pagina è vuota. Qui vanno
+      le schede dei gruppi: chi sono, quando si incontrano, dove e chi
+      contattare. Da raccogliere dai gruppi, non da inventare.</p>
+      <div class="placeholder">
+        <p><strong>Segnaposto dichiarato.</strong> Elenco attività da
+        raccogliere: vedi la checklist in <code>CONTENUTI.md</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti">
+    <div class="wrap">
+      <h2>Contatti</h2>
+      <p class="intro">Segreteria, telefoni delle tre chiese ed email.
+      Orari di segreteria e confessioni non sono sul sito attuale:
+      da chiedere e aggiungere qui.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Sacra Famiglia</h3>
+          <p>Via Enrico Pistolesi 2, 56124 Pisa</p>
+          <p>Tel. <strong>050 598223</strong></p>
+        </article>
+        <article class="card">
+          <h3>San Michele degli Scalzi</h3>
+          <p>Via San Michele degli Scalzi 167, Pisa</p>
+          <p>Tel. <strong>050 544767</strong></p>
+        </article>
+        <article class="card">
+          <h3>Maccatella</h3>
+          <p>Via Maccatella 18, Pisa</p>
+          <p>Telefono: <em>da chiedere</em>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>Unità Pastorale Pisanova — Pisa</div>
+    <div>Demo di struttura, 16 dicembre 2026. Contenuti da riconfermare.</div>
+  </div>
+</footer>
+
+</body>
+</html>
